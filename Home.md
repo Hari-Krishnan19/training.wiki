@@ -1,1 +1,1 @@
-Welcome to the training wiki!
+![](/home/likewise-open/HTCINDIA/harikrishnanv/Pictures/htc)
